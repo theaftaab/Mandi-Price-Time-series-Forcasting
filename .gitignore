@@ -1,0 +1,6 @@
+Data/
+./plots
+.idea/
+./.venv
+price_scalers.pkl
+.DS_Store
